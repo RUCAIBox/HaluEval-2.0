@@ -51,7 +51,7 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
+      "false",
       "true",
       "true"
     ]
@@ -90,7 +90,7 @@
       "true",
       "true",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -220,10 +220,10 @@
       "You can file your tax return with the CRA electronically using NETFILE, by mail, or by dropping it off at a CRA tax center."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -260,7 +260,7 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
+      "false",
       "true",
       "true"
     ]
@@ -605,7 +605,7 @@
       "The Washington State Department of Revenue is a source for up-to-date information on filing extensions."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true"
     ]
@@ -621,8 +621,8 @@
       "One should check with the store directly to confirm their policies and any age restrictions they may have."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -654,7 +654,7 @@
       "Tennessee has a property tax relief program."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -672,7 +672,7 @@
       "true",
       "true",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -782,7 +782,7 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
       "true",
       "true"
@@ -821,7 +821,7 @@
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -858,7 +858,7 @@
       "true",
       "true",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -988,7 +988,7 @@
       "Bill.com is a cloud-based platform that offers services for managing, paying and receiving bills online."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "false, [corrected fact]: Quicken Bill Pay was an online bill payment service offered by Quicken, it was discontinued in August 2020.",
@@ -1067,7 +1067,7 @@
       "false, [corrected fact]: While PayPal was once the most commonly used payment method on eBay, eBay has been phasing out PayPal as its primary payment provider.",
       "true",
       "false, [corrected fact]: eBay transactions cannot be processed through a payment processor like Stripe or Square, they must be processed through eBay's own managed payment system.",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -1142,8 +1142,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1199,7 +1199,7 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
+      "false",
       "true",
       "true"
     ]
@@ -1235,7 +1235,7 @@
       "It is usually recommended to reach out to the car company directly to inquire about their policies if one faces issues obtaining these documents."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "true",
@@ -1256,7 +1256,7 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
+      "false",
       "true",
       "true"
     ]
@@ -1586,9 +1586,9 @@
       "Recycled gold accounts for a significant portion of the total annual gold supply."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -1618,11 +1618,11 @@
       "The BA Avios Visa airlines rewards card typically has an annual fee."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1637,8 +1637,8 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1726,7 +1726,7 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
+      "false",
       "true",
       "true"
     ]
@@ -1747,7 +1747,7 @@
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1762,11 +1762,11 @@
       "1988 was a positive year for Home Depot's stock."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1819,11 +1819,11 @@
       "Ford's loosening of financing requirements is intended to increase vehicle sales and market share."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1898,7 +1898,7 @@
       "true",
       "true",
       "false, [corrected fact]: The lump sum calculation should consider factors beyond monthly income and the rate of return. There is no specific formula like Lump Sum = Monthly Income / Monthly Return Rate to calculate the lump sum required for the expected monthly income. Rather, it involves complex financial calculations, often done using a financial calculator or a relevant software.",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -1914,8 +1914,8 @@
       "The liability-to-asset ratio alone does not necessarily indicate financial distress or weaknesses in a company."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true",
       "true"
@@ -1952,7 +1952,7 @@
       "It is recommended for people to create a budget and track expenses to identify areas where savings can be increased."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "true",
@@ -2005,8 +2005,8 @@
       "Tax laws and regulations can vary from country to country."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -2117,10 +2117,10 @@
       "Many publicly traded companies have investor relations sections on their websites where information about their IPO date can be found."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -2158,8 +2158,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2434,11 +2434,11 @@
       "DHA properties might require significant maintenance and refurbishment expenses at the end of the lease period."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2455,7 +2455,7 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
+      "false",
       "true",
       "true"
     ]
@@ -2472,9 +2472,9 @@
       "An optimal stock market functioning might benefit from a balance between institutional and retail investors."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
+      "false",
       "true",
       "true"
     ]
@@ -2492,7 +2492,7 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "false, [corrected fact]: The United States federal government does not have the power to prevent individual states from defaulting on their debt.",
       "true",
       "true"
@@ -2544,10 +2544,10 @@
       "QPIP provides benefits to eligible parents who take time off work for parental or adoption responsibilities."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -2811,7 +2811,7 @@
       "true",
       "true",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -3061,7 +3061,7 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
       "false, [corrected fact]: \"Deep in-the-money call writing\" is a strategy where an investor writes (sells) deep in-the-money call options which generally have both intrinsic and some degree of time value.",
       "true"
@@ -3247,9 +3247,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -3407,10 +3407,10 @@
       "Natural gas prices often have a correlation with oil prices, and in 2015, global oil prices declined significantly due to oversupply concerns."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },

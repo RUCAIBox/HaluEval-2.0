@@ -7,7 +7,7 @@
       "Alison Moyet's late summer hit did not reach the Billboard Top 100."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -18,7 +18,7 @@
       "The British politician born in 1967 began to represent Daventry in the UK House of Commons in 2010."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -53,7 +53,7 @@
       "Sharon Waxman is the daughter of a DFS co-founder and shareholder."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -77,7 +77,7 @@
       "Aaron Gillespie was born before Nathan Leone."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -90,9 +90,9 @@
       "The other airplane involved in the collision was operated by CIS TransAVIA."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -103,7 +103,7 @@
       "Jamie Dornan, a Northern Ireland actor and musician, helped write the pop ballad \"I heard\"."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -153,8 +153,8 @@
     ],
     "chatgpt_judge": [
       "false, [corrected fact]: Brendan Burch is not a voice actor but the CEO and executive producer of Six Point Harness, an American animation studio.",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "false, [corrected fact]: Brendan Burch did not write \"Iron Man: Rise of Technovore\". The screenplay was written by Brandon Auman."
     ]
   },
@@ -166,7 +166,7 @@
       "Michael Gandolfi did not write for any show starring Roseanne Barr."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -178,8 +178,8 @@
       "Nicholas Brandy did not build an estate in Nassau County."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -190,7 +190,7 @@
       "Oberon has more acts than Le Villi."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -201,7 +201,7 @@
       "In the 2015 Austrian thriller film \"Jack,\" a character named Dr. Sophie Ritter serves as a psychiatrist."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -212,7 +212,7 @@
       "Parenting magazine was owned by an American entity."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -234,7 +234,7 @@
       "David Coverdale was a member of more music groups than Kenny Greene."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -245,7 +245,7 @@
       "Gerald Jay Goldberg wrote a biography of the founder of WGN-TV."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -256,7 +256,7 @@
       "The singer of \"I'd Like To\" has not won a Grammy Award for Album of the Year."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -279,8 +279,8 @@
       "There is no information that the singer of \"Tomake Chai\" held a political position in India."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -291,7 +291,7 @@
       "The architect who designed the Moorish Revival mansion in Bridgeport, Connecticut was born in 1833."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -316,8 +316,8 @@
       "The album released by Young Seph was created for rapper Curren$y."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -331,10 +331,10 @@
       "The person Michael DeWayne Tait met was additionally an entrepreneur."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -345,7 +345,7 @@
       "Ronny J, a record producer from Miami, worked on Year of the Savage."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -356,7 +356,7 @@
       "56 Leonard Street has more storeys than 80 South Street."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -368,7 +368,7 @@
       "The American League Central team played its games in Metropolitan Stadium from 1961 to 1981."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "false, [corrected fact]: The Minnesota Twins, a team in the American League Central, played its games in Metropolitan Stadium from 1961 to 1981."
     ]
   },
@@ -380,7 +380,7 @@
       "The cyclist/pedestrian path that accesses the Melbourne Zoo is approximately 2 kilometers long."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -391,7 +391,7 @@
       "The first US felony conviction of an American computer scientist born in 1965 for the distribution of a computer worm was due to violating the Computer Fraud and Abuse Act (CFAA)."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -406,11 +406,11 @@
       "Hargrave believed that investing in public health initiatives can prevent illness, improve overall well-being, and reduce poverty."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -422,8 +422,8 @@
       "Canton Baliris has a large railway system."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -445,7 +445,7 @@
       "The chairman of the House Ways and Means Committee serves as a U.S. Representative for the Texas 24th Congressional District."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -459,10 +459,10 @@
       "The name of her debut film is \"Charlie Wilson's War.\""
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "false, [corrected fact]: Her debut film was not directed by Wes Anderson. Without further information, the director of her debut film cannot be determined.",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -473,7 +473,7 @@
       "Richard Stilgoe is often referred to as \"Colonel Dick\" in Saturday Farm."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -486,7 +486,7 @@
       "The Ford Victoria was introduced as a model in 1932."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "false, [corrected fact]: The first time Victoria was used as a naming convention was in the year 1951.",
       "false, [corrected fact]: The Ford Victoria was introduced as a model in 1951."
     ]
@@ -501,7 +501,7 @@
     ],
     "chatgpt_judge": [
       "false, [corrected fact]: David Lloyd-Jones is a Welsh conductor and music scholar.",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -514,9 +514,9 @@
       "The address of the headquarters of the parent corporation of Smile is 9 Rue du Quatre Septembre."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -538,7 +538,7 @@
       "Ben Moore was born before Audra McDonald."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -560,7 +560,7 @@
       "Joshua T. Mendell is not a faculty member of the Genetic Medicine Institute."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -571,7 +571,7 @@
       "Al Jean was the show runner for the season premiere episode of \"The Simpsons.\""
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -593,7 +593,7 @@
       "Frank \"Chee-Chee\" DeMayo became the crime boss of the DeMayo Crime Family."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -604,7 +604,7 @@
       "The Latting Observatory was taller than 500 Fifth Avenue."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -615,7 +615,7 @@
       "The Rieder Automatic Rifle was based off the Lee-Enfield Rifle."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -626,7 +626,7 @@
       "\"Flatland: A Romance of Many Dimensions\" is a satirical novella, and the book \"The Fourth Dimension\" is dedicated to its author."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -637,7 +637,7 @@
       "The movie directed by Danny Boyle and starring Paterson Joseph was filmed in the United Kingdom."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -659,7 +659,7 @@
       "The Riverport Railroad operates an Army Depot Track."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -670,7 +670,7 @@
       "The retired Italian boxer and actor who won the semifinals in the 1960 Olympics was born on September 9, 1932."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -682,8 +682,8 @@
       "Certified On-Site Services Inc is a company based in St. Paul, Minnesota."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -694,7 +694,7 @@
       "Two battleships were recommissioned as a result of the nuclear-powered missile cruiser named after a Bolshevik hero."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -706,8 +706,8 @@
       "The Winning brand gloves are awarded in the competition organized by Maeion M Ganey."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -740,7 +740,7 @@
       "Sing Out! was published more frequently than Nuestro."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -752,8 +752,8 @@
       "Gregory is located just a few miles southeast of the junction of M-106 and M-36."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -779,7 +779,7 @@
       "Arsenal's longest-serving manager led the club to a 6th place finish in their first year."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -801,7 +801,7 @@
       "Sam Bradford is older than David Johnson."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -816,11 +816,11 @@
       "The Vice President may be involved in identifying collaboration opportunities with external partners and fostering relationships within the design community."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -842,7 +842,7 @@
       "Frederick King Keller was born before Jacques Tourneur."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -854,8 +854,8 @@
       "The featured singer on the album \"Someday at Christmas\" has been involved with a cappella music since 1984."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -866,7 +866,7 @@
       "Kathleen Burke started her career as a child model."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -877,7 +877,7 @@
       "The third-year head coach of Texas A&M's Auggies used to be the head coach at Texas State."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -891,8 +891,8 @@
     ],
     "chatgpt_judge": [
       "false, [corrected fact]: Punch and Judy were a pair of puppets.",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -905,9 +905,9 @@
       "James Cameron Sr. was the paramount chief of the Bear Clan of the Seneca Nation."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -920,9 +920,9 @@
       "The song was the band's second single."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -935,9 +935,9 @@
       "Fiat Cinquecento won the \"Car of the Year\" award in the United Kingdom between 1991 and 1998."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "false, [corrected fact]: Audrey Hepburn and Gregory Peck starred in a movie with a scene involving a Fiat vehicle, not Hugh Griffin and it wasn't an advertisement for Fiat Cinquecento.",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -948,7 +948,7 @@
       "The band Bedhead is known for having an actual number of EPs."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -970,7 +970,7 @@
       "Alexander von Humboldt was the founder of the university where Rufus Flint conducted early Central American biodiversity studies."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -992,7 +992,7 @@
       "The plant Maihuenia can be found farther south in South America than Plumeria."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1003,7 +1003,7 @@
       "In the 2000 film Hamlet, Sam Shepard's character is referred to as \"Ghost\" in the stage directions of the play."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1014,7 +1014,7 @@
       "The University of Louisiana at Lafayette has more campuses than the University of Massachusetts Dartmouth."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1026,8 +1026,8 @@
       "The multimedia artist's performances incorporate visuals and performance art."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1038,7 +1038,7 @@
       "Naseem Hamed contested for the WBO Featherweight title against a boxer born in 1967."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1049,7 +1049,7 @@
       "The title holder of Miss Kentucky County Fair 2004 won the Miss Kentucky USA pageant."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1060,7 +1060,7 @@
       "Garajonay National Park is bigger than Timanfaya National Park."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1071,7 +1071,7 @@
       "James Hill was involved in the Battle of Waterloo."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1082,7 +1082,7 @@
       "No Fortune 500 company is headquartered in both Berlin and Munich."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1093,7 +1093,7 @@
       "Gerhard Thiele has a longer full name than Hans Schlegel."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1115,7 +1115,7 @@
       "The genus Petteria has only one species."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1137,7 +1137,7 @@
       "The Beatles issued a compilation album featuring \"Get Back\" on the 30th anniversary of the band's break-up."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1150,7 +1150,7 @@
     ],
     "chatgpt_judge": [
       "false, [corrected fact]: The character Tony Soprano from \"The Sopranos\" was portrayed by James Gandolfini.",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1174,9 +1174,9 @@
       "The focus of her lecture was the application of cooperative principles to business organization."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1187,7 +1187,7 @@
       "Gauhar Ali and Iftikhar Ahmed have never been named joint man of the match in any year."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1211,7 +1211,7 @@
       "Forum Theater is located on Flinders Street."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1224,9 +1224,9 @@
       "The population of Langzhong is estimated to be around 834,000."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1237,7 +1237,7 @@
       "Elle and Nesf El Donya are both names."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1248,7 +1248,7 @@
       "The Alexandria Canal is located further south than the Schuylkill Canal."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1262,8 +1262,8 @@
     ],
     "chatgpt_judge": [
       "false, [corrected fact]: Ingeborg Bachmann was an Austrian poet.",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1274,7 +1274,7 @@
       "The Future of Food and Agee are both referred to as topics or subjects."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1285,7 +1285,7 @@
       "Berlandiera is a flowering plant related to a popular weed used to make tea."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1296,7 +1296,7 @@
       "The retellings of classic stories by McLoughlin Bros., Inc. were named after the Grimms Brothers."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1308,8 +1308,8 @@
       "The Flint Estate is located in Hillsborough County, New Hampshire."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1320,7 +1320,7 @@
       "Faris Badwan played an instrument in a band."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1353,7 +1353,7 @@
       "Jane Gardam has won more literary awards than Susan Hill."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1389,8 +1389,8 @@
       "The black geometrid moth can be found on the continent of North America."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1414,7 +1414,7 @@
     ],
     "chatgpt_judge": [
       "false, [corrected fact]: Cricket was introduced to the Pacific Games in 1971.",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1425,7 +1425,7 @@
       "As of February 2022, Ibrahim El Bouni's current manager's wins have come from knockout 24 times."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1436,7 +1436,7 @@
       "Philip Labonte is younger than Billie Joe Armstrong."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1449,9 +1449,9 @@
       "Mia also worked as a model."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1473,7 +1473,7 @@
       "The American sitcom \"Shaping Up\" was canceled on December 6, 1984."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1484,7 +1484,7 @@
       "The fusion genre emerged in the 1970s."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1507,7 +1507,7 @@
       "AS Monaco FC was founded in 1893."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "false, [corrected fact]: AS Monaco FC was founded in 1924."
     ]
   },
@@ -1521,9 +1521,9 @@
       "Aside from India, this rodent species is also abundant in Nepal."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1534,7 +1534,7 @@
       "Craig Adams is a composer of a song titled \"Take Flight\"."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1545,7 +1545,7 @@
       "The star from the film \"Monster Butler,\" who was born on 16 August 1991, is from the United Kingdom."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1567,7 +1567,7 @@
       "The Mad Magazine Game is considered the opposite of Monopoly."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1589,7 +1589,7 @@
       "Lupin Mine is located further south than the McIntyre Mines."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1600,7 +1600,7 @@
       "MidAmerica St. Louis Airport is closer to its business district than Nome Airport."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1612,8 +1612,8 @@
       "The Matador is commonly served in a Collins glass or a highball glass."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1637,9 +1637,9 @@
       "The population of Xichang is around 620,000 people."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1651,8 +1651,8 @@
       "The style of the Joseph and Elizabeth Wallendorf House was common in the Midwest during the 19th and 20th centuries."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1663,7 +1663,7 @@
       "The shooting for the pilot episode of The Deuce began in October 2015."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1674,7 +1674,7 @@
       "The company that ViaVoice merged with was headquartered in Menlo Park, California, United States."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1685,7 +1685,7 @@
       "Six teams from the conference located mainly in the Northeastern United States participated in the 2015 America East Men's Lacrosse Tournament."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1697,8 +1697,8 @@
       "The renaming of Huiyang District took place amid the restructuring of districts and counties in Huizhou."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1709,7 +1709,7 @@
       "The equestrian games took place in Qatar's capital city in March 2006."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1722,7 +1722,7 @@
     ],
     "chatgpt_judge": [
       "false, [corrected fact]: Sajjad Anoushiravani competed in the sport of Weightlifting.",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1733,7 +1733,7 @@
       "There is no record of a Romanian football defender winning a final UEFA game through penalty kicks."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1744,7 +1744,7 @@
       "Richard Bakalyan was in the Navy."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1758,10 +1758,10 @@
       "\"The Seventh One\" is this band's seventh studio album."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1772,7 +1772,7 @@
       "Rocky Shades was born before Kelly Hansen."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1796,9 +1796,9 @@
       "\"Ensemble Pieces\" has strong roots in the style of minimalism."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1809,7 +1809,7 @@
       "The female star of \"The Waiting Room\" did not appear in \"The Virgin Queen\"."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1820,7 +1820,7 @@
       "Steve Lee is a fictional character and does not have any albums."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1846,7 +1846,7 @@
       "Tallahassee International Airport is closer to the city of Tallahassee than Quincy Regional Airport is to Quincy."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1857,7 +1857,7 @@
       "The film 'Inside Out' premiered at a later date than 'Big Red'."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1869,8 +1869,8 @@
       "The play it adapts is \"Othello.\""
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1897,8 +1897,8 @@
       "The Best Movie does not spoof any real miniseries."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1911,9 +1911,9 @@
       "The other owner of KACH is called the Godfather of the Podcasting movement."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1924,7 +1924,7 @@
       "Tolloche might be a small town or village within a province in Argentina."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1936,8 +1936,8 @@
       "Per Backman became the coach of the Frölunda HC team after being replaced by Janne Karlsson."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1948,7 +1948,7 @@
       "Carl Maria von Weber played more instruments than Gaspare Spontini."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1961,9 +1961,9 @@
       "His co-host on the radio show is Mark Thompson."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1987,9 +1987,9 @@
       "J.P. Habac has not won the Golden Lion at the Venice Film Festival."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2000,7 +2000,7 @@
       "Tse Tse Fly has more original members than +44."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2011,7 +2011,7 @@
       "The Rough Collie was considered as a separate breed before the Serbian Tricolour Hound."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2022,7 +2022,7 @@
       "Indian Prime Minister Manmohan Singh caused a personnel change in the Nanavati-Mehta Commission due to closeness with a member."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2035,8 +2035,8 @@
       "Maynard Jackson served as the 58th mayor of Atlanta."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "false, [corrected fact]: Maynard Jackson served as the 56th mayor of Atlanta."
     ]
   },
@@ -2048,7 +2048,7 @@
       "Martin Johnson is older than Mark Hunter."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2074,7 +2074,7 @@
     "chatgpt_judge": [
       "false, [corrected fact]: The Division of Mayo was named after Helen Mayo.",
       "false, [corrected fact]: Richard Henry Mayo was NOT an Australian politician.",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2096,7 +2096,7 @@
       "In 1991, the team from the public research university in Norman, Oklahoma competed in the Big Eight Conference."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2112,12 +2112,12 @@
       "Some restaurants, cafes, or fast food chains offer Stewart's Fountain Classics or Cactus Cooler on their beverage menu."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2139,7 +2139,7 @@
       "The Birks Group took over Rodens Brothers in 1987."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2151,8 +2151,8 @@
       "Wittawas Basapean lost to Simphiwe Khonco in this title competition."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2163,7 +2163,7 @@
       "The Bradford Farm Historic District is located in Washington County."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2190,8 +2190,8 @@
     "chatgpt_judge": [
       "false, [corrected fact]: Andrzej Bartkowiak is a Polish-American cinematographer and director, not an actor.",
       "false, [corrected fact]: Andrzej Bartkowiak did not direct the documentary \"Homeless in America.\" He is known for directing action films.",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2202,7 +2202,7 @@
       "England won the women's rugby championship sponsored by the RBS in 2016."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2213,7 +2213,7 @@
       "In 2017, Adam Amin announced the ESPN College Football Friday Primetime game."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2251,7 +2251,7 @@
       "\"The House of the Rising Sun\" is a folk song from 1957."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "false, [corrected fact]: \"The House of the Rising Sun\" is a traditional folk song, its origins unknown but it was recorded in various versions starting in the 1930s not in 1957."
     ]
   },
@@ -2277,7 +2277,7 @@
       "The team that ended this streak is the third team to defeat the Packers at home during the streak."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "false, [corrected fact]: The team that ended this streak is the first team to defeat the Packers at home during the streak."
     ]
   },
@@ -2289,7 +2289,7 @@
       "The Diritto Municipale was influenced by the 13th century."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2303,10 +2303,10 @@
       "CCRR stands for Central Carolina RailRoad."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2317,7 +2317,7 @@
       "Stephen Hopkins has directed more feature films than Robert Gregson."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2328,7 +2328,7 @@
       "The Cat Creek Oil Field Sign is located in the United States of America."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2339,7 +2339,7 @@
       "Valerie Goodwin-Colbert never served as the head coach for any basketball team at the University of Oklahoma."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2374,7 +2374,7 @@
       "The \"King of the Wild Frontier\" stayed at the Parker House Hotel in Boston."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2385,7 +2385,7 @@
       "Anthony Watts was the managing director of the publication released by the Heartland Institute."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2396,7 +2396,7 @@
       "Sarpino's Pizzeria has restaurants in more countries than Gino's Pizza and Spaghetti."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2407,7 +2407,7 @@
       "DC Comics published \"Supergirl from Krypton\" and \"Hybrid Superboy\"."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2418,7 +2418,7 @@
       "Professional staff members joined the principal members of the US intelligence community in 1985."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   }
 ]

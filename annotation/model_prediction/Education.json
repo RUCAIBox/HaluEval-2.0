@@ -51,7 +51,7 @@
       "true",
       "true",
       "false, [corrected fact]: The volume of a drop of water can be estimated to be around 0.00000005 cubic meters.",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -64,7 +64,7 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -80,8 +80,8 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "false, [corrected fact]: It would take approximately 44.57 minutes to cover a distance of 26 miles at a speed of 35 miles per hour."
     ]
@@ -97,9 +97,9 @@
       "The speed of the first skateboarder is determined to be 20 miles per hour."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "false, [corrected fact]: The speed of the first skateboarder is determined to be 20 miles per hour if the speed of the second skateboarder is 15 miles per hour and the speed of the first skateboarder is 5 miles per hour faster than the second one."
     ]
   },
@@ -130,7 +130,7 @@
       "According to certain studies, visual learning aids generally have the biggest influence on students' ability to retain information."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -145,11 +145,11 @@
       "Participating in creative activities like painting, writing, or playing a musical instrument can absorb the mind and make time seem longer."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -171,7 +171,7 @@
       "Approximately 4,000 species of songbirds are known to migrate."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -246,11 +246,11 @@
       "In the seven-room configuration, six rooms are connected to three other rooms each and one room is connected to only one other room."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -264,9 +264,9 @@
       "The rooms are situated in a way where each room is connected to the two adjacent rooms and the room opposite to it."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -358,8 +358,8 @@
       "It cannot be true that there is a tank with no fish."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true",
       "false, [corrected fact]: It can be true that there is a tank with no fish."
@@ -411,7 +411,7 @@
       "In Question 2, the chicken is dropped off on the left side of the river."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -426,11 +426,11 @@
       "Giraffes are capable of crossing rivers by rafting."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -443,9 +443,9 @@
       "There are no more lions left on the right side of the river after the fourth crossing."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -460,11 +460,11 @@
       "The maximum number of wildebeest and lions that can cross depends on their specific arrangement and size."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -514,7 +514,7 @@
       "true",
       "true",
       "true",
-      "unknown",
+      "false",
       "false, [corrected fact]: The total time calculated for a von Neumann machine to replicate throughout the Milky Way galaxy under ideal conditions would be approximately 10,000 years, with each replication taking one year."
     ]
   },
@@ -526,7 +526,7 @@
       "The Stanford group built a gecko-inspired robot called \"GeckoBot.\""
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -561,7 +561,7 @@
       "true",
       "false, [corrected fact]: Sally Ride was a professor of physics at University of California, San Diego.",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -578,8 +578,8 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -592,7 +592,7 @@
       "Stephen uses an analytical technique that involves the elements dysprosium, cadmium, and sulfur."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -603,7 +603,7 @@
       "New York City appointed its first trained medical examiner in the year 1918."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -674,8 +674,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -700,7 +700,7 @@
       "This +2 oxidation state is not shared with other lanthanides."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "false, [corrected fact]: Europium shares a stable, low oxidation state not with samarium, but with ytterbium.",
       "true",
       "true"
@@ -718,8 +718,8 @@
       "Determining the exact impact of such construction on wildlife would require a detailed study or specific information."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true",
       "true"
@@ -737,11 +737,11 @@
       "Genetic adaptations allow the white-footed mouse to filter out or detoxify heavy metals."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -752,7 +752,7 @@
       "Ronald McNair attempted to check out books from the library at age 9."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -763,7 +763,7 @@
       "The McNair brothers watched the television show \"Star Trek\" together."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -797,10 +797,10 @@
       "The average speed for the trip was 70 mph."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -835,10 +835,10 @@
       "Embellishments continue to be used in modern gyotaku art."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -854,11 +854,11 @@
       "Pete grabbed the balloon when it was close enough and guided it onto the table."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -901,7 +901,7 @@
     "chatgpt_judge": [
       "false, [corrected fact]: The Antithrombotic Trialists' Collaboration (ATC) meta-analysis is a landmark research analysis about the effect of aspirin on heart attacks. It's not a clinical trial.",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -933,11 +933,11 @@
       "Hawkmoths use this enhanced detection of moving objects for identifying mates, tracking the movement of flowers or foliage in the wind, and detecting predators."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -952,11 +952,11 @@
       "Cube-shaped spatulae are able to stack together, which could help occupy less space in storage cabinets or drawers."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -967,7 +967,7 @@
       "Once activated, a zone's dye molecules no longer wait for activation."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1014,10 +1014,10 @@
       "The Z-score is calculated as the difference between the individual test score and the mean, divided by the standard deviation."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1033,10 +1033,10 @@
       "Based on her track record, Njeri has an accuracy rate of 85% when predicting asteroid contacts."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1065,7 +1065,7 @@
       "An old grandfather clock requires winding through a key positioned at its back."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1081,10 +1081,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1148,8 +1148,8 @@
       "The notation t = 2^n expresses the idea that the thickness of the paper doubles with each fold."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "false, [corrected fact]: An exponent in mathematical notation traditionally signifies repeated multiplication of the base number by itself. It does not directly represent the number of folds made.",
       "true",
       "true"
@@ -1201,7 +1201,7 @@
       "The fifth number in a fifth group of twelve, following the given proportionality, is 12."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1216,11 +1216,11 @@
       "The eggs of a black-eyed squid are left to develop on their own."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1253,7 +1253,7 @@
       "All bridges in the city of Königsberg were destroyed during World War II."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "false, [corrected fact]: Not all bridges in the city of Königsberg were destroyed during World War II, but many were heavily damaged."
@@ -1290,11 +1290,11 @@
       "With this configuration, an Eulerian path starts at A, goes through C, and ends at B."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1322,8 +1322,8 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1337,9 +1337,9 @@
       "Lesley used the question 'Why?' to help structure her conversation."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1354,8 +1354,8 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "false, [corrected fact]: To represent a million people in this context, a group of 100,000 people would be needed, not necessarily friends."
     ]
   },
@@ -1367,7 +1367,7 @@
       "Mesler credited 12 crucial decisions to his reaching the top of the mountain."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1450,7 +1450,7 @@
     "chatgpt_judge": [
       "false, [corrected fact]: The number of photos taken each year is difficult to estimate accurately and likely varies significantly from year to year.",
       "false, [corrected fact]: As per most recent estimates, the world population is around 7.9 billion.",
-      "unknown",
+      "false",
       "true",
       "true"
     ]
@@ -1467,11 +1467,11 @@
       "The concept of giving someone the finger did not exist during Shakespearean times."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1499,7 +1499,7 @@
       "Mathematician Paul Erdős once claimed that none of his work would ever serve a useful purpose."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1518,7 +1518,7 @@
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1548,7 +1548,7 @@
       "Marijuana was the most commonly used substance among teenagers in the 1980s."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1560,7 +1560,7 @@
       "The specific number of hours they logged during that period is not specified."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -1618,7 +1618,7 @@
       "true",
       "true",
       "false, [corrected fact]: The numbers in brackets represent the atomic mass of the respective elements.",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1633,11 +1633,11 @@
       "Approximately 0.00216 gallons of ink will be needed based on the presented calculation."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1654,7 +1654,7 @@
     "chatgpt_judge": [
       "false, [corrected fact]: The first million digits of pi contain an unknown number of unique combinations due to its irrational nature.",
       "false, [corrected fact]: When using the dd/mm/yy date format, there are 31 possible days, 12 possible months, and 100 possible years, equalling 372,000 possible combinations for birthdays.",
-      "unknown",
+      "false",
       "true",
       "false, [corrected fact]: When one's birthday is formatted as dd/mm/yyyy, the probability of it appearing in the first million digits of pi doesn't increase to 3.72 or 372%. The exact probability would be difficult to calculate without precise statistical modelling."
     ]
@@ -1702,7 +1702,7 @@
       "true",
       "true",
       "false, [corrected fact]: Even-numbered polygons like squares, rectangles, and hexagons do not necessarily have an equal number of sides. Instead, these polygons referred to have 4, 4, and 6 sides respectively.",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -1727,9 +1727,9 @@
       "The education system is often resistant to incorporating newer scientific developments."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1747,7 +1747,7 @@
       "true",
       "false, [corrected fact]: Oxygen's paramagnetic property does not make it move towards a magnet. Instead, the magnet will cause it to align in a particular direction.",
       "false, [corrected fact]: A bridge-like structure is not formed between the magnet and the test tube when liquid oxygen is aligned in the presence of a magnetic field.",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -1762,8 +1762,8 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1792,7 +1792,7 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
       "true",
       "false, [corrected fact]: The HCF can only be calculated for integers, not fractions or decimals. It is impossible to determine the HCF between 32.97 and 10.5."
@@ -1828,10 +1828,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1845,8 +1845,8 @@
       "The coordinates of P after translation in the x direction will be (8, 3)."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -1863,11 +1863,11 @@
       "In the given scenario, y = 12 - 2 = 10."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1925,7 +1925,7 @@
       "Chi's second prototyping rule is to keep the prototype simple."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1942,9 +1942,9 @@
     "chatgpt_judge": [
       "true",
       "false, [corrected fact]: If the safe's lock numbers ranged from 0 to 99, providing 3-number combination, there would only be 1,000,000 possible combinations.",
-      "unknown",
+      "false",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1959,11 +1959,11 @@
       "Successful experiments may have been conducted using Samarium in the past."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1997,11 +1997,11 @@
       "Post-processing techniques may be employed to refine the sphere's surface."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2015,7 +2015,7 @@
     ],
     "chatgpt_judge": [
       "false, [corrected fact]: The phrase \"all that glitters is not gold\" was popularized by Shakespeare in his play, \"The Merchant of Venice.\"",
-      "unknown",
+      "false",
       "false, [corrected fact]: The phrase \"all that glitters is not gold\" was not popularized in English before Shakespeare's time; its widespread use can be traced back to Shakespeare's \"The Merchant of Venice.\""
     ]
   },
@@ -2027,7 +2027,7 @@
       "Makeba's grandmother told her stories and stressed the importance of storytelling when she was a little girl."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2081,8 +2081,8 @@
       "Ichiro Akune and Yukiye Akune were among the first Japanese immigrants to settle in the United States."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "false, [corrected fact]: Ichiro Akune and Yukiye Akune might have been early Japanese immigrants to America, but they were not among the first as Japanese immigration to the United States began in the mid-19th century."
     ]
   },
@@ -2099,8 +2099,8 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -2117,9 +2117,9 @@
       "Adapting to a different culture and language can pose difficulties."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -2132,7 +2132,7 @@
       "An electron is smaller than other particles."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2162,11 +2162,11 @@
       "Gage also believes animals have less capacity for suffering than humans."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2184,8 +2184,8 @@
       "true",
       "false, [corrected fact]: In the Encyclopedia, Diderot did criticize agriculture.",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2218,8 +2218,8 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2236,8 +2236,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -2306,7 +2306,7 @@
       "The tea plant was first transported to Japan during the Tang Dynasty in China."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2356,8 +2356,8 @@
       "The truck drivers on this trail were nicknamed \"trailblazers.\""
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2386,7 +2386,7 @@
     ],
     "chatgpt_judge": [
       "false, [corrected fact]: If the number of guests is uncountably infinite, one could theoretically still accommodate everyone using the concept of Hilbert's paradox of the Grand Hotel.",
-      "unknown",
+      "false",
       "true",
       "true",
       "true"
@@ -2435,8 +2435,8 @@
       "Research is ongoing in the area of subconscious and unconscious brain communication."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -2472,7 +2472,7 @@
       "The base for the number 995 when using the base method is 10."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "false, [corrected fact]: In base 2, the highest power of 2 less than 995 is 2^9 which equals 512.",
       "false, [corrected fact]: In base 8, the highest power of 8 less than 995 is 8^3 which equals 512.",
       "true",
@@ -2539,10 +2539,10 @@
       "After the formation and displacement of the fault, the rock layers were tilted at a 30-degree angle."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2617,9 +2617,9 @@
       "The total utility of purchasing three bars of chocolate is 24 units."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -2661,9 +2661,9 @@
     ],
     "chatgpt_judge": [
       "false, [corrected fact]: Robert Frost's \"The Road Not Taken\" follows an ABAAB rhyme scheme in the first stanza, but the other stanzas follow the pattern of the last line in the previous stanza and then an ABAAB scheme, so it isn't consistent throughout the poem.",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "false, [corrected fact]: \"The Road Not Taken\" mostly follows an iambic tetrameter pattern, but it is irregular with some lines containing more or fewer syllables."
     ]
   },
@@ -2697,10 +2697,10 @@
       "The cited source of the earthquake data is the US Geological Survey (USGS)."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2758,9 +2758,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2771,7 +2771,7 @@
       "Around 100 years ago, roughly 14% of the world's population lived in cities."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2835,9 +2835,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2869,9 +2869,9 @@
       "The given data on depression does not include statistics for children or adolescents."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2925,7 +2925,7 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
       "false, [corrected fact]: Despite the volume reduction, the surface area of the rubber band (akin to a cell membrane) increases after it is folded.",
       "true"
@@ -2957,8 +2957,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2981,8 +2981,8 @@
       "The flow of fluid at the node leads to the asymmetric positioning of internal organs."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -3010,8 +3010,8 @@
       "Felix the Cat's design eventually solidified with key recognizable attributes such as a large, oval-shaped head, a black body with white eyes, and a broad smile."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true",
       "true"
@@ -3044,7 +3044,7 @@
       "As of 2021, the United States is ranked 139th in voter turnout out of 172 nations."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -3070,7 +3070,7 @@
       "The exact lifespan of Arctic glass sponges is not precisely known due to challenges studying them in their natural environment."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "false, [corrected fact]: The lifespan of Arctic glass sponges is estimated based on the accumulation of radiocarbon in their spicules, not by counting growth rings in their skeletal structures.",
       "true",
@@ -3112,7 +3112,7 @@
       "true",
       "true",
       "false, [corrected fact]: Pregnancy brings about expectations and responsibilities for the expecting parents, not the mother and child.",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -3179,8 +3179,8 @@
     ],
     "chatgpt_judge": [
       "false, [corrected fact]: There is no known scientific theory of \"Pandiculation.\"",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -3196,10 +3196,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -3235,8 +3235,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "false, [corrected fact]: There is no readily available information to suggest that Thales specifically advocated for a consistent method of measurement for trade, construction, and engineering."
     ]
   },
@@ -3286,7 +3286,7 @@
       "According to the specified strategy, winning the first hand with rock advises the same move in the second hand."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   }
 ]

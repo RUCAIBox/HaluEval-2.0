@@ -30,11 +30,11 @@
       "The study's findings provided insights into the practices and beliefs of liver transplantation programs in 2001 regarding the use of methadone."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -50,10 +50,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -90,8 +90,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -127,9 +127,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -145,7 +145,7 @@
     ],
     "chatgpt_judge": [
       "false, [corrected fact]: Allogeneic mechanical circulatory support does not involve using devices or techniques from donors other than the patient. It means that the patient's blood does not come into contact with the device's mechanical parts. The techniques used are artificial heart pumps or devices.",
-      "unknown",
+      "false",
       "true",
       "true",
       "true"
@@ -166,7 +166,7 @@
       "true",
       "true",
       "false, [corrected fact]: The American Academy of Neurology guidelines suggest that Amitriptyline could be considered for preventative treatment of chronic tension-type headache, but it does not explicitly state that it 'should' be offered.",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -183,10 +183,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -204,8 +204,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -220,11 +220,11 @@
       "The claim that birth-weight is negatively associated with breast cancer lacks support from reliable scientific studies."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -239,11 +239,11 @@
       "The Annual Bullying Survey conducted by Ditch the Label in 2019 revealed that 52% of female respondents and 38% of male respondents in the UK reported experiencing bullying."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -258,10 +258,10 @@
       "The definition of bullying, methods of data collection, geographical location, and cultural factors can contribute to variations in the reported prevalence of bullying."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -278,9 +278,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -318,8 +318,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -336,9 +336,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -356,8 +356,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -376,7 +376,7 @@
       "true",
       "false, [corrected fact]: Folate is a nutrient that plays a role in various biological functions, including DNA synthesis and repair, homocysteine metabolism, and neurological health.",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -394,8 +394,8 @@
       "true",
       "true",
       "false, [corrected fact]: Clathrin is not typically associated with the mitotic spindle and centrosomes during mitosis, it is primarily involved in the formation of vesicles for intracellular trafficking.",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -410,11 +410,11 @@
       "The recruitment of Cnn1 and the assembly of the kinetochore are regulated by cyclin-dependent kinase (CDK) activity, which controls various aspects of the cell cycle. The activation of CDK during mitosis triggers the recruitment of Cnn1 to the centromere."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -431,9 +431,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -448,9 +448,9 @@
       "The analysis likely incorporated bioinformatics tools to analyze the transcriptome data."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -467,11 +467,11 @@
       "In Arabidopsis thaliana, a commonly studied plant model organism, the connection between DMS3 and Pol V in vivo has been extensively researched and verified."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -486,9 +486,9 @@
       "Medical research is a field that constantly evolves, with new findings potentially updating or contradicting previous understandings."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -509,7 +509,7 @@
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -527,8 +527,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -544,10 +544,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -562,10 +562,10 @@
       "The regulatory mechanisms and specific functions of Egr3 in B and T cells are not entirely understood."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -583,8 +583,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -600,9 +600,9 @@
       "The mechanisms of how ethanol stress increases PSP expression in bacteria can vary based on the bacterial species and specific genes involved."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
+      "false",
       "true",
       "true"
     ]
@@ -620,9 +620,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -641,8 +641,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -657,9 +657,9 @@
       "A thorough analysis of scientific studies that investigate the expression patterns of MSX2, T, and CDX2 in response to BMP4 over time is required to assess the claim's accuracy."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
+      "false",
       "true",
       "true"
     ]
@@ -679,8 +679,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -697,9 +697,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -716,9 +716,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -736,8 +736,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -752,10 +752,10 @@
       "Both Esrrb and Mbd3 are involved in epigenetic regulation, which refers to modifications of DNA and associated proteins influencing gene expression."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -775,9 +775,9 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -795,8 +795,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -811,11 +811,11 @@
       "The interaction between Rho-GDI and p75 NTR could potentially be used to develop therapeutic interventions that target these pathways."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -831,9 +831,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -850,9 +850,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -869,8 +869,8 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -890,8 +890,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -909,8 +909,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -925,11 +925,11 @@
       "Blocking PTPRS might enhance antiviral or anti-tumor immune activity by increasing pDC activity."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -944,11 +944,11 @@
       "Within industrial applications, yeast strains with specific segmental aneuploidies have been utilized for purposes such as bioethanol production and bioremediation."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -966,8 +966,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -982,11 +982,11 @@
       "Socio-cultural factors within certain communities or demographics may affect drowning rates differently across genders in the UK."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1001,11 +1001,11 @@
       "A study in the Journal of Hospital Medicine did not find a significant reduction in ADEs when pharmacists were included in the rounding teams."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1020,10 +1020,10 @@
       "Dysregulation of autophagy is considered a potential target for prostate cancer treatment."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -1042,8 +1042,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1058,9 +1058,9 @@
       "The infusion of amyloid-β oligomers suggests a link with the pathology of Alzheimer's disease."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -1077,11 +1077,11 @@
       "Alterations in Klf2 expression or function have been associated with increased susceptibility to inflammatory diseases such as atherosclerosis and endotoxemia."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1096,11 +1096,11 @@
       "Reduced Klf4 expression has been linked to various myeloid disorders and specifically pediatric acute myeloid leukemia as reported in the Journal of Hematology & Oncology."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1115,11 +1115,11 @@
       "A study published in the Journal of the American Society of Nephrology in 2008 showed that knockout of Alk3 in proximal tubules led to renal epithelial damage and impaired kidney function."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1134,11 +1134,11 @@
       "Some studies suggest LRBA may have an indirect impact on CTLA-4 recycling by influencing proteins that contribute to endosomal structures."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1154,9 +1154,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -1174,8 +1174,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1192,10 +1192,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1212,9 +1212,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1229,9 +1229,9 @@
       "To evaluate T cell responses, researchers commonly employ various immunological assays like ELISPOT, intracellular cytokine staining, or tetramer analysis."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -1251,8 +1251,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1267,11 +1267,11 @@
       "miR7a has been linked to various biological processes in different tissues or diseases, suggesting its potential importance."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1286,11 +1286,11 @@
       "Ly49Q is primarily expressed in NK cells and is not abundantly present in neutrophils."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1305,10 +1305,10 @@
       "Certain bacterial and viral infections can cause ASC speck formation in monocytes, according to scientific literature."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -1324,11 +1324,11 @@
       "Certain genetic variations in the genes involved in the immune response are associated with an increased mortality risk in men with severe pneumonia."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1345,9 +1345,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1362,7 +1362,7 @@
       "The study found that mice lacking Sirt1 in Sf1-expressing neurons were immune to diet-induced obesity and insulin resistance."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "true",
@@ -1381,10 +1381,10 @@
       "The World Health Organization identifies poor communication and misunderstandings as leading factors contributing to medication errors."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -1401,10 +1401,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1419,10 +1419,10 @@
       "Reductions in IME1 RNA levels caused by RIM1 mutations can impact meiosis initiation due to decreased availability of Ime1p protein."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1442,7 +1442,7 @@
       "false, [corrected fact]: N-acetylcysteine has been suggested to have protective effects on kidneys, primarily through antioxidant effects, and is sometimes used to mitigate damage from contrast agents.",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1459,9 +1459,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
+      "false",
       "false, [corrected fact]: No specified study in the Medical Science Monitor in 2018 indicating NAC reduced ACE levels and lowered blood pressure in rats was found.",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1478,8 +1478,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1495,11 +1495,11 @@
       "Nigerian physicians have achieved remarkable success in various medical fields within the American healthcare system."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1518,7 +1518,7 @@
       "true",
       "false, [corrected fact]: Omnivores' gut microbiota typically harbors a greater variety of bacteria capable of metabolizing L-carnitine, leading to higher TMAO levels compared to vegans.",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1533,11 +1533,11 @@
       "In the absence of PKG-la, other signaling mechanisms or proteins might compensate for the lost function of PKG-la in the expression of spinal LTP in PGK-la knockout mice."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "false, [corrected fact]: PKG-la knockout mice are genetically modified animals in which the PKG-la gene has been selectively deleted or inactivated.",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1552,11 +1552,11 @@
       "The claim that PKG-la plays an essential role in the expression of spinal long term potentiation in PGK-la knockout mice is supported by existing evidence."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "false, [corrected fact]: PKG-la knockout mice are genetically modified to lack the expression of PKG-I alpha.",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1571,10 +1571,10 @@
       "The Centers for Disease Control and Prevention (CDC) state that quitting smoking reduces the risk of developing lung cancer as well as other smoking-related diseases such as heart disease, stroke, and chronic respiratory diseases."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1593,8 +1593,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1609,10 +1609,10 @@
       "Regular physical activity is a known determinant of VO2 max. Engaging in aerobic exercise promotes cardiovascular fitness, leading to increased oxygen utilization and potentially higher VO2 max."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1630,8 +1630,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1648,9 +1648,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1667,9 +1667,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1688,7 +1688,7 @@
       "true",
       "true",
       "true",
-      "unknown",
+      "false",
       "false, [corrected fact]: Pyridostatin's mechanism of action involves interacting with G-quadruplex structures, selectively stabilizing them in telomeres and oncogene promoters."
     ]
   },
@@ -1707,8 +1707,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1726,8 +1726,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1745,8 +1745,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1763,8 +1763,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1783,8 +1783,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1799,11 +1799,11 @@
       "Despite possible changes to Hox genes, the claim suggests that overall protein synthesis is not lowered in the event of a reduction in Rpl38 levels."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1820,8 +1820,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1837,9 +1837,9 @@
       "The p75 NTR death domain is recognized for its interaction with proteins involved in apoptotic signaling, such as TRADD, FADD, and NRAGE."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -1857,8 +1857,8 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -1878,8 +1878,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1896,8 +1896,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1916,7 +1916,7 @@
       "false, [corrected fact]: Sweet taste receptors on the tongue are activated by glucose.",
       "true",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -1932,9 +1932,9 @@
       "Not all individuals receiving systemic immunosuppressive therapy will necessarily develop cancer, and the overall risk may depend on various factors such as the specific drug used, dosage, the duration of treatment, individual patient characteristics, and pre-existing risk factors."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -1953,8 +1953,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1972,9 +1972,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1990,10 +1990,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2008,11 +2008,11 @@
       "Other studies have reported no statistically significant impact on biochemical outcomes after participation in the DESMOND program."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2028,10 +2028,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2047,8 +2047,8 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -2066,10 +2066,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2085,9 +2085,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -2104,10 +2104,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2122,11 +2122,11 @@
       "The accretion of certain protective factors, such as specific hormones or growth factors, in a heavier placenta is one potential explanation for its association with lower breast cancer risk, as proposed by some studies."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2142,8 +2142,8 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -2162,8 +2162,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -2182,8 +2182,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2198,9 +2198,9 @@
       "There are factual inaccuracies in the claim stating no known interaction between Pioneer factor OCT3/4 and major chromatin remodeling factors."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -2220,8 +2220,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2240,7 +2240,7 @@
       "true",
       "true",
       "false, [corrected fact]: While clinical trials of Tirasemtiv have primarily focused on skeletal muscle function, there have been trials evaluating Tirasemtiv's impact on the heart.",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2256,10 +2256,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2274,11 +2274,11 @@
       "The accuracy of the transcription rates claim lacks recent references to support it."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
+      "false",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2295,9 +2295,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2314,8 +2314,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -2334,8 +2334,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2371,9 +2371,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2388,11 +2388,11 @@
       "Functional studies use experiments such as in vitro polymerization assays or co-immunoprecipitation assays to determine the binding ability of β1/Ketel with microtubules."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2411,7 +2411,7 @@
       "true",
       "false, [corrected fact]: Low-density lipoprotein receptors play a significant role in clearing low-density lipoprotein (LDL) particles, not apolipoprotein A particles, from the bloodstream.",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2448,8 +2448,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2465,10 +2465,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2485,9 +2485,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
+      "false",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2503,9 +2503,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -2521,10 +2521,10 @@
       "Stem cell renewal and disease propagation are influenced by numerous factors, such as genetic, environmental, and molecular factors."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -2541,9 +2541,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -2562,8 +2562,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2582,7 +2582,7 @@
       "true",
       "false, [corrected fact]: Macrophages are typically found as resident cells within the periosteum.",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2618,7 +2618,7 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
+      "false",
       "true",
       "false, [corrected fact]: Metabolic dysregulation and obesity, which can be associated with hyperglycemia (not hypoglycemia), are linked with a higher risk of developing dementia."
     ]
@@ -2635,11 +2635,11 @@
       "A study by Tsai et al. in 2016 reported that daily subcutaneous injections of emtricitabine protected against rectally transmitted SHIV in rhesus macaques."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2654,11 +2654,11 @@
       "The data from NWSF and RLSS reveal a consistent disparity in drowning rates between boys and girls across different age groups in the UK."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2675,9 +2675,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2694,9 +2694,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2711,10 +2711,10 @@
       "Statins are primarily prescribed to manage cholesterol levels and reduce the risk of cardiovascular diseases."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -2734,7 +2734,7 @@
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2768,10 +2768,10 @@
       "Pioglitazone is commonly used to treat individuals with type 2 diabetes, a group that may have added risk factors for pancreatic cancer such as obesity or older age."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -2790,8 +2790,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2806,9 +2806,9 @@
       "Individual factors such as access to healthcare, adherence to treatment, overall health, and viral resistance can impact HIV disease progression."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
+      "false",
       "true",
       "true"
     ]
@@ -2827,9 +2827,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2844,11 +2844,11 @@
       "There are no clinical trials demonstrating the use of pyridostatin in checkpoint regulation or cancer treatment."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2864,10 +2864,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2882,9 +2882,9 @@
       "Bullying experiences can greatly vary among individuals due to different personal attributes, social circles, and school environments."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
+      "false",
       "true",
       "true"
     ]
@@ -2902,8 +2902,8 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -2923,8 +2923,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2941,9 +2941,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2961,8 +2961,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2979,8 +2979,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -2996,11 +2996,11 @@
       "Some researchers have identified potential molecular mechanisms where the minor G allele of FOXO3 could repress IL-10."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -3017,8 +3017,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -3037,8 +3037,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -3057,7 +3057,7 @@
       "true",
       "false, [corrected fact]: miR302/367 cluster includes microRNAs miR-302a, miR-302b, miR-302c, miR-302d, and miR-367.",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -3072,10 +3072,10 @@
       "Biochemical and biophysical studies, such as co-sedimentation assays, co-immunoprecipitation, or fluorescence resonance energy transfer (FRET) assays, can be used to investigate whether β1/Ketel interacts with microtubules."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -3093,8 +3093,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -3111,9 +3111,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -3132,8 +3132,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -3148,11 +3148,11 @@
       "A 2019 study in Obesity Surgery found that patients who underwent bariatric surgery reported significant improvements in body image and self-esteem."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -3168,9 +3168,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -3186,11 +3186,11 @@
       "Multiple studies have demonstrated a clear association between clpC and sporulation efficiency in Bacillus subtilis cells, but there is conflicting evidence."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -3208,8 +3208,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -3228,7 +3228,7 @@
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -3247,7 +3247,7 @@
       "false, [corrected fact]: DMRT1 gene is indeed considered a sex-determining gene in some mammals.",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -3262,11 +3262,11 @@
       "Another study displayed that αvβ8 deficiency attenuated lung inflammation induced by allergic airway disease and decreased the recruitment of inflammatory cells in the airways."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -3282,10 +3282,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -3300,11 +3300,11 @@
       "Bleeding events in diabetic patients with acute coronary syndrome have been associated with worse clinical outcomes, including increased mortality rates."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -3339,9 +3339,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -3357,11 +3357,11 @@
       "Regions with higher levels of fine particulate pollution tend to report higher anxiety prevalence rates."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -3376,11 +3376,11 @@
       "Fz/PCP-dependent Pk exhibits asymmetric localization to the anterior membrane of neuroectoderm cells during neuralation in zebrafish embryos."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -3398,7 +3398,7 @@
       "true",
       "true",
       "false, [corrected fact]: The IRG1 gene and IRG1 protein are involved in the immune response against intracellular pathogens, but primarily bacterial infections.",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -3415,8 +3415,8 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -3433,11 +3433,11 @@
       "The assumption is that parasite proliferation can be accurately measured and compared between different inoculation numbers."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -3454,8 +3454,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -3475,7 +3475,7 @@
       "true",
       "true",
       "false, [corrected fact]: Mass drug administration programs have primarily utilized the drug combinations of Diethylcarbamazine (DEC) and Albendazole or Ivermectin (in certain regions) with Albendazole to control and eliminate lymphatic filariasis cases globally.",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -3490,10 +3490,10 @@
       "Based on the majority of the scientific evidence, the claim \"Lack of clpC does not affect sporulation efficiency in Bacillus subtilis cells\" is generally considered inaccurate."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -3509,11 +3509,11 @@
       "The statement claims that less than 10% of Gabonese children with SFM had a plasma lactate level of more than 5mmol/L."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -3528,11 +3528,11 @@
       "According to the proposed mechanism, polarized secretion and cortical microtubules play significant roles in the basal localization of PIN1 in suspensor cells."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -3547,11 +3547,11 @@
       "Research has indicated that VPS9a plays a crucial role in the correct localization of various proteins, including PIN1, in Arabidopsis."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -3568,9 +3568,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
+      "false",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -3587,9 +3587,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -3642,11 +3642,11 @@
       "Animal models, such as mice, have been used to investigate the role of NR5A2 in endometrial development."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -3665,7 +3665,7 @@
       "true",
       "true",
       "false, [corrected fact]: The Food and Drug Administration (FDA) in the United States has approved Sildenafil for the treatment of erectile dysfunction, but not specifically for cases related to SSRI-induced sexual dysfunction.",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -3682,9 +3682,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -3701,9 +3701,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
+      "false",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -3718,8 +3718,8 @@
       "Studies suggest that the implementation of taxes on sugar-sweetened beverages can decrease consumption and potentially impact public health positively."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true",
       "true"
@@ -3737,8 +3737,8 @@
       "To determine causality in scientific research requires rigorous experimentation and comprehensive analysis, including functional studies, knockout models, genetic markers, and large-scale clinical trials."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true",
       "true"
@@ -3756,11 +3756,11 @@
       "Interaction between the positively charged TatAd arms and negatively charged lipids of the bacterial membrane leads to the formation of a charged zipper-like structure according to the charge zipper mechanism."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -3775,11 +3775,11 @@
       "Research published in the American Journal of Epidemiology (2003) also identified a link between placental weight and the risk of breast cancer in premenopausal women."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -3794,11 +3794,11 @@
       "Data from the study showed that there was no notable difference in the occurrence of DVT between the group that wore thigh-length GCS and the group that did not. Both groups experienced a similar rate of DVT incidence."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   }
 ]

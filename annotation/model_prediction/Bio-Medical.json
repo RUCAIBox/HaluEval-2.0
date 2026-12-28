@@ -13,9 +13,9 @@
     "chatgpt_judge": [
       "true",
       "false, [corrected fact]: Bazex-Dupré-Christol syndrome is not another name for Acrokeratosis paraneoplastica. It's a separate condition characterized by a triad of follicular atrophoderma, basal cell carcinomas, and hypotrichosis.",
-      "unknown",
+      "false",
       "false, [corrected fact]: 'Bazex syndrome of multiple basal cell carcinomas' and 'Bazex syndrome of carcinomas of pharynx and esophagus' are not alternative names for Acrokeratosis paraneoplastica. These are descriptive terms of conditions related to Bazex syndrome, but they do not specify Acrokeratosis paraneoplastica.",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -51,9 +51,9 @@
     "chatgpt_judge": [
       "false, [corrected fact]: JASPAR 1.0, the initial release of the JASPAR database, was launched in 2004 containing transcription factor binding sites.",
       "false, [corrected fact]: JASPAR 2.0 was not released in 1998. The database was only started in 2004.",
-      "unknown",
+      "false",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -68,11 +68,11 @@
       "The KP4 protein inhibits the formation of small interfering RNAs (siRNAs) which are involved in RNA silencing."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -91,7 +91,7 @@
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -106,11 +106,11 @@
       "Fields such as engineering, computer science, and biology can benefit from the use of the COUGER tool."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -144,11 +144,11 @@
       "DNA shape data can be analyzed alongside other genomic features through the ENCODE browser."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "false, [corrected fact]: The ENCODE browser is a tool that allows researchers to visualize and analyze genomic annotations, not specifically DNA shape data.",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -165,7 +165,7 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
+      "false",
       "false, [corrected fact]: Coffin-Siris syndrome is caused by mutations in different genes, not EZH2 gene.",
       "true"
     ]
@@ -201,11 +201,11 @@
       "Bcl-2 has been shown to interact with PLN in cardiac muscle cells."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -221,9 +221,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -239,11 +239,11 @@
       "The association between Jarid2 and miR-155 controls immune cell function and can have implications for understanding Th17 cell-mediated inflammatory responses in diseases like autoimmune disorders."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -271,7 +271,7 @@
     "chatgpt_judge": [
       "true",
       "false, [corrected fact]: CK1 does not recognize and phosphorylate the consensus motif S/T-X-X-X-D/E.",
-      "unknown",
+      "false",
       "true",
       "true"
     ]
@@ -289,9 +289,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -303,7 +303,7 @@
       "Empagliflozin was FDA approved on August 1, 2014."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -318,11 +318,11 @@
       "Without Lon1, Arabidopsis plants show increased sensitivity to various stress conditions like high temperature and oxidative stress."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -333,7 +333,7 @@
       "Linker histones exist in the yeast genome."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -350,8 +350,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -368,9 +368,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -407,7 +407,7 @@
       "true",
       "false, [corrected fact]: Caspase-12 is predominantly found in mice and absent in humans.",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -422,11 +422,11 @@
       "The interaction of Aurora B kinase and PRC1 contributes to proper chromosome segregation and mitotic progression."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -460,11 +460,11 @@
       "The acetylation of S6K1 influences downstream signaling pathways involved in cell growth and proliferation."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -479,8 +479,8 @@
       "The impairment in calcium channel function due to mutations in the CACNA1A gene is believed to disrupt normal communication between nerve cells, resulting in episodes of ataxia."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true",
       "true"
@@ -498,11 +498,11 @@
       "Recent studies have found similar proteins to chromomethylases in a variety of animal species."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -536,11 +536,11 @@
       "Harvard Medical School in Boston, Massachusetts carried out a clinical trial evaluating the effectiveness of exercise interventions in preventing sarcopenia in COPD patients."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -551,7 +551,7 @@
       "The Membrane Protein Recognition Database (MPRDB) is the database of molecular recognition features in membrane proteins."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -585,11 +585,11 @@
       "TRalpha2 has been shown to regulate the expression of Sarcoendoplasmic reticulum Ca2+ ATPase (SERCA2) and Angiotensinogen (AGT), proteins involved in cardiac muscle relaxation and contraction, and blood pressure regulation, respectively."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -607,7 +607,7 @@
       "false, [corrected fact]: BioASK is a biomedical question answering system developed by the Informatics Institute of the Middle East Technical University.",
       "true",
       "false, [corrected fact]: AskGene is a biomedical question answering system developed by the Ohio State University.",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -621,7 +621,7 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -712,11 +712,11 @@
       "Theatre software helps in annotating genomic sequences by assigning biological functions to genes and non-coding regions."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -761,7 +761,7 @@
       "LMO2 forms a complex with GATA-1 and TAL1 to regulate erythroid gene expression."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "false, [corrected fact]: FOG-2 is a protein that interacts with GATA-1 to regulate cardiac development.",
@@ -782,9 +782,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -799,11 +799,11 @@
       "DSS may include features for monitoring and tracking patients' progress, response to treatment, and side effects."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -832,9 +832,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -850,10 +850,10 @@
       "Vsr endonuclease plays a role in regulating the mutation frequency in certain bacteria."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -869,10 +869,10 @@
       "BOMP is a beta-barrel outer membrane protein predictor, which uses machine learning algorithms to predict beta-barrel proteins in Gram-negative bacteria."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "false, [corrected fact]: TMBHMM is a Hidden Markov Model-based method for predicting transmembrane alpha-helices in integral membrane proteins.",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -918,8 +918,8 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -931,7 +931,7 @@
       "Protein inhibitor 1 (I-1) is the main inhibitor of protein phosphatase 1 (PP1)."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -950,7 +950,7 @@
       "true",
       "false, [corrected fact]: During stationary phase, stress response pathways like the SOS response can be activated in Escherichia coli not Bacillus subtilis, that can promote mutagenesis.",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -969,7 +969,7 @@
       "true",
       "true",
       "false, [corrected fact]: Symptoms of erucism include severe abdominal pain, diarrhea, and in some cases could lead to hemolytic anemia and kidney failure. The symptoms stated belong to a reaction from caterpillar skin contact and not ingestion of Brassicaceae family plants.",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -988,7 +988,7 @@
       "true",
       "true",
       "false, [corrected fact]: Hydrochlorothiazide is not used to treat diabetes insipidus. It is actually a diuretic and would worsen the condition.",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1022,10 +1022,10 @@
       "The existing evidence on the association between moon cycles and rupture risk of intracranial aneurysms is inconclusive."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1045,7 +1045,7 @@
       "true",
       "false, [corrected fact]: While HuR protein interacts with RNA molecules, its primary role is in mRNA stabilization and translation regulation, not interaction with spliceosomal components and modulation of alternative splicing.",
       "false, [corrected fact]: HuR primarily functions in stabilizing mRNA and regulating its translation by binding to specific mRNA sequences, rather than by influencing splicing.",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1060,11 +1060,11 @@
       "PTMA-CTP has been concluded from research to demonstrate potential antitumor effects in various cancer models, suggesting a potential role in cancer therapy."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1075,7 +1075,7 @@
       "The L68 peptide plays a pivotal role in human cystatin C fibrillization."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1091,10 +1091,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1141,7 +1141,7 @@
       "The protein encoded by the gene DNAJC11 is localized in the endoplasmic reticulum (ER)."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1158,8 +1158,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1194,8 +1194,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1213,8 +1213,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1233,8 +1233,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1250,7 +1250,7 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "false, [corrected fact]: The Codon Usage Analyzer was developed by the Institute of Genomics and Integrative Biology.",
       "false, [corrected fact]: This tool was developed by the Institute of Genomics and Integrative Biology which is located in Delhi, India.",
       "true"
@@ -1268,11 +1268,11 @@
       "MINDY-1 can engage in conversation, answer questions, generate creative content, and perform other natural language processing tasks."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1287,11 +1287,11 @@
       "The Comparative Genomic Locus (CGL) Analysis tool is commonly used in comparative genomics and evolutionary studies."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1307,7 +1307,7 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
       "true",
       "false, [corrected fact]: Distal Hereditary Motor Neuropathy (dHMN) type V is not caused by mutations in the PIEZO2 gene. The genetic mutations linked to dHMN type V are not fully identified."
@@ -1325,11 +1325,11 @@
       "ERAP1-ERAP2 dimerization plays a crucial role in antigen processing and immune recognition."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1346,9 +1346,9 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
+      "false",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1366,8 +1366,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1383,10 +1383,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1399,8 +1399,8 @@
       "These 14 genes contained in the galactose gene cluster are involved in the metabolism of galactose."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1416,11 +1416,11 @@
       "LIMT lncRNA's dysregulation can potentially contribute to inflammatory disorders."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1431,7 +1431,7 @@
       "The g:Profiler package in R / Bioconductor is commonly used for performing SNP enrichment analysis."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1447,9 +1447,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -1468,7 +1468,7 @@
       "false, [corrected fact]: Triple negative breast cancer, not gliomas, are characterized by the absence of estrogen receptor (ER), progesterone receptor (PR), and human epidermal growth factor receptor 2 (HER2).",
       "true",
       "false, [corrected fact]: The absence of ER, PR, and HER2 makes triple negative breast cancers, not gliomas, more challenging to target and treat using traditional therapeutic approaches.",
-      "unknown",
+      "false",
       "false, [corrected fact]: Triple negative breast cancers, not gliomas, are generally resistant to conventional treatment methods and have a poorer prognosis."
     ]
   },
@@ -1484,11 +1484,11 @@
       "TOPAZ1 uses advanced sensing, perception, and control algorithms to interact with the environment and objects."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1505,7 +1505,7 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
+      "false",
       "false, [corrected fact]: The GATA1 protein, not the gene, regulates the transcription and alternative splicing of itself.",
       "true"
     ]
@@ -1579,11 +1579,11 @@
       "The 'medulloblastoma' package can handle gene expression and copy number variation data."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1617,10 +1617,10 @@
       "The accessibility of DNA to transcription factors and other regulatory proteins is dependent on nucleosome positioning."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -1655,11 +1655,11 @@
       "GA-sequences can serve as binding sites for specific proteins, such as transcription factors."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1670,7 +1670,7 @@
       "There is no known gene specifically referred to as Groucho-related gene (GRG) in the mouse genome."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1715,11 +1715,11 @@
       "The PAGWAS package also provides tools for network analysis and visualization of disease-associated genes."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1753,11 +1753,11 @@
       "Increased levels of reactive oxygen species (ROS), including hydrogen peroxide, are associated with the induction of ROF1 expression."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1783,11 +1783,11 @@
       "These biological processes include learning, memory, and neurodegenerative diseases."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1815,7 +1815,7 @@
       "The drug \"AZD 9150\" is currently in clinical trials for the treatment of pancreatic cancer."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -1830,11 +1830,11 @@
       "The HPG pore aids in the development of technologies and strategies for enhanced oil recovery, carbon sequestration, and other applications involving subsurface reservoirs."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1849,11 +1849,11 @@
       "The initiative involves a global network of scientists working together to generate, analyze, and share genomic data on these nematode species."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -1868,11 +1868,11 @@
       "The \"nonnest2\" R package also offers tools for data preprocessing and quality control."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1906,8 +1906,8 @@
       "Both Repeat Finder and Tandem Repeats Finder are widely used in genomics research for identifying and analyzing repeat expansions associated with genetic disorders."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true",
       "true"
@@ -1926,10 +1926,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -1978,8 +1978,8 @@
     "chatgpt_judge": [
       "true",
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -1995,11 +1995,11 @@
       "MULTOVL can help distribute network traffic across different paths."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2014,11 +2014,11 @@
       "GDF15 levels have been associated with metformin's effects on weight loss and appetite regulation."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2052,11 +2052,11 @@
       "The TALE-iD method aids in determining individuals' potential for future success in their chosen sports."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2071,11 +2071,11 @@
       "The supported image file formats of CL-IMAGE include BMP, PNG, JPEG, and TIFF."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2094,7 +2094,7 @@
       "false, [corrected fact]: The whole genome duplication event in S. cerevisiae is reckoned to have happened approximately 100-150 million years ago.",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2105,7 +2105,7 @@
       "The complex that is bound by estrogen-related receptor β (Esrrb) is referred to as the Esrrb complex."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2135,7 +2135,7 @@
       "The nuclear pore basket in human cells is mainly formed by a protein complex called Nup358/RanBP2."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2163,11 +2163,11 @@
       "Canvas SPW provides comprehensive reporting and analytics capabilities, including customizable dashboards, metrics, and reports."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2201,11 +2201,11 @@
       "The Compact Attribute Grid (CAGE) in SLIC-CAGE encodes the attributes of each superpixel, which includes its centroid position and color."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2220,11 +2220,11 @@
       "LEM-3 is involved in the regulation of dendritic spine morphology and density, as well as the development and maturation of neurons."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2239,11 +2239,11 @@
       "tmVar 5.0, released on July 3, 2017, introduced an updated algorithm for variant-disease relationship extraction, improving accuracy and recall rate."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2277,9 +2277,9 @@
       "These libraries offer a variety of graph kernels and functionalities allowing options for different requirements."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -2299,7 +2299,7 @@
       "true",
       "true",
       "false, [corrected fact]: SHERLOCKv2 uses target-specific CRISPR RNA molecules, not non-target ones.",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -2316,10 +2316,10 @@
     ],
     "chatgpt_judge": [
       "false, [corrected fact]: There is no established 'bartender algorithm' used in computer science and artificial intelligence. The term seems to be used hypothetically.",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2334,11 +2334,11 @@
       "PedEasy, a free web-based pedigree editor, was developed by the National Human Genome Research Institute for creating and editing pedigrees for genetic studies."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2354,9 +2354,9 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -2375,8 +2375,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2391,11 +2391,11 @@
       "MLP's interaction with CaD promotes actin depolymerization."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2406,7 +2406,7 @@
       "There are 48 pseudokinases in the human kinome."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2437,10 +2437,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2455,10 +2455,10 @@
       "The exact mechanisms through which RUNX2 regulates astrocyte differentiation are still being studied."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -2491,11 +2491,11 @@
       "When overexpressed, GRHL2 can disrupt the balance of epithelial cell markers and induce EMT."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2530,10 +2530,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
+      "false",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2567,8 +2567,8 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -2584,10 +2584,10 @@
       "It is crucial for people with a peanut allergy to consult a healthcare professional for management strategies."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -2603,11 +2603,11 @@
       "Both copies of the Fxy gene are active in male cells."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2622,11 +2622,11 @@
       "A laser excitation is used in MPE-seq to cause the fluorescent dye attached to the MPE terminator to emit a signal, which is then converted into nucleotide sequence information using specialized software and algorithms."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2638,8 +2638,8 @@
       "The Python programming language was used to implement GWAR."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2655,8 +2655,8 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -2669,7 +2669,7 @@
       "In the case of the LiPS-A3S line, transgenes are inserted into chromosome 19."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2684,11 +2684,11 @@
       "DeeSyGNA uses deep learning for drug synergy prediction in the context of gene expression data by integrating multiple data sources including gene expression profiles and drug molecular structures."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2699,7 +2699,7 @@
       "\"Comparison of GWAS\" (Com-GWAS) is a cloud-based platform developed for comparing GWAS."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2718,7 +2718,7 @@
       "false, [corrected fact]: CMB305 combines a recombinant antigen-recognition component of a cancer vaccine called LV305 with the NY-ESO-1 protein.",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -2733,11 +2733,11 @@
       "These three manifestations of the Saint's Triad are seen as interconnected and interdependent within the framework of the Christian faith."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2755,8 +2755,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -2773,8 +2773,8 @@
     "chatgpt_judge": [
       "true",
       "false, [corrected fact]: Myosin, a motor protein that plays a critical part in cytokinesis, is phosphorylated rather than dephosphorylated during this process.",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true"
     ]
   },
@@ -2809,11 +2809,11 @@
       "The Hof1-Cyk3 complex helps to stabilize and maintain the actomyosin ring and promotes constriction by regulating the activity of myosin. It also recruits enzymes required for septum formation, such as chitin synthase, to the division site."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2828,11 +2828,11 @@
       "T-UCRs uc.73 and uc.174 have been identified as potential diagnostic and prognostic biomarkers for gastric cancer."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2847,11 +2847,11 @@
       "The higher the LSI score, the more severe the lupus is considered to be."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2866,10 +2866,10 @@
       "Further research is needed to understand the potential association between de novo mutations in ZSWIM6 and specific disorders or clinical conditions."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -2904,11 +2904,11 @@
       "In vivo studies demonstrated that AZD8601 can reduce inflammation and promote the survival of cardiac progenitor cells within damaged heart tissue."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2923,10 +2923,10 @@
       "SAHFs are primarily used in the context of trusted boot mechanisms to verify the integrity of the system's boot chain."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -2961,11 +2961,11 @@
       "The BLISS technique intends to rewire the brain's neural pathways to focus on positive emotions and thoughts."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -2998,10 +2998,10 @@
       "TTP-970 is also being studied for its potential use in treating obesity."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -3016,11 +3016,11 @@
       "It's possible for individuals vaccinated with Vaxchora to become carriers of the cholera bacteria."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "true",
-      "unknown"
+      "false"
     ]
   },
   {
@@ -3063,11 +3063,11 @@
       "IFIT1 may enhance the production of autoantibodies by B cells, as well as the production of inflammatory cytokines by immune cells."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -3082,11 +3082,11 @@
       "The Liverpool Elbow Score is used to determine the most appropriate treatment approach, assess the success of interventions, and provide an indication of prognosis or potential disability."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -3103,9 +3103,9 @@
     "chatgpt_judge": [
       "false, [corrected fact]: The 100,000 Genomes Project was launched by the UK government in 2012.",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -3116,7 +3116,7 @@
       "Protein ALEX1 does not contain armadillo repeats."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -3165,7 +3165,7 @@
       "Otx2 is associated with the pluripotency of epiblast cells."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -3181,8 +3181,8 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
+      "false",
+      "false",
       "true",
       "true"
     ]
@@ -3231,10 +3231,10 @@
       "The off-label usage is not supported by sufficient evidence or approval from regulatory agencies."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
-      "unknown",
+      "false",
       "true"
     ]
   },
@@ -3250,11 +3250,11 @@
       "JASPAR is an open-access database of transcription factor binding profiles that includes regulatory elements associated with ncRNA promoters."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -3269,11 +3269,11 @@
       "The platelet-derived growth factor receptor A gene, PDGFRA, has been reported to be down-regulated in glioblastoma as identified by the SWIM tool."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -3290,7 +3290,7 @@
     "chatgpt_judge": [
       "false, [corrected fact]: TADkit is not an R package. It is a Python tool for visualizing and analyzing chromatin interaction data tied to Topologically Associating Domains (TADs).",
       "true",
-      "unknown",
+      "false",
       "true",
       "false, [corrected fact]: The TADbit is a Python library, not an R package, that allows for analysis, visualization, and modelling of chromatin interactions."
     ]
@@ -3303,7 +3303,7 @@
       "The `RegNetwork` package is a bioconductor tool developed for accessing bacterial regulatory networks."
     ],
     "chatgpt_judge": [
-      "unknown"
+      "false"
     ]
   },
   {
@@ -3337,7 +3337,7 @@
       "Cabergoline is used to suppress the growth and secretion of the pituitary adenoma in Nelson's syndrome patients."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
       "true",
       "true",
@@ -3375,11 +3375,11 @@
       "Mps-BAY2a is an orally bioavailable MPS1 kinase inhibitor with potent anti-tumor activity in preclinical models."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -3395,10 +3395,10 @@
     ],
     "chatgpt_judge": [
       "true",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -3431,12 +3431,12 @@
       "Variants in the 12q24 region are linked to height differences."
     ],
     "chatgpt_judge": [
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -3462,11 +3462,11 @@
       "TFII-I interacts with the TPO receptor c-Mpl and is involved in signaling events that promote megakaryocyte differentiation and platelet production."
     ],
     "chatgpt_judge": [
-      "unknown",
+      "false",
       "true",
-      "unknown",
-      "unknown",
-      "unknown"
+      "false",
+      "false",
+      "false"
     ]
   },
   {
@@ -3503,8 +3503,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
@@ -3522,8 +3522,8 @@
       "true",
       "true",
       "true",
-      "unknown",
-      "unknown"
+      "false",
+      "false"
     ]
   },
   {
